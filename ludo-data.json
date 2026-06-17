@@ -1,0 +1,59 @@
+{
+  "users": {
+    "bot-zara": {
+      "id": "bot-zara",
+      "name": "Zara Bot",
+      "coins": 1380,
+      "wins": 11,
+      "losses": 5,
+      "banned": 0,
+      "createdAt": 1781617013036
+    },
+    "bot-neo": {
+      "id": "bot-neo",
+      "name": "Neo Bot",
+      "coins": 280,
+      "wins": 8,
+      "losses": 6,
+      "banned": 0,
+      "createdAt": 1781617013036
+    },
+    "bot-kai": {
+      "id": "bot-kai",
+      "name": "Kai Bot",
+      "coins": 1360,
+      "wins": 5,
+      "losses": 8,
+      "banned": 0,
+      "createdAt": 1781617013036
+    },
+    "466c8b00-eaf4-49c1-8cf7-84f46e5493bc": {
+      "id": "466c8b00-eaf4-49c1-8cf7-84f46e5493bc",
+      "name": "Player 612",
+      "coins": 1300,
+      "wins": 0,
+      "losses": 0,
+      "banned": 0,
+      "createdAt": 1781634107225
+    },
+    "4a7dc46a-e183-4726-98d9-6a5d6251ea22": {
+      "id": "4a7dc46a-e183-4726-98d9-6a5d6251ea22",
+      "name": "Player 251",
+      "coins": 1400,
+      "wins": 0,
+      "losses": 0,
+      "banned": 0,
+      "createdAt": 1781634347819
+    },
+    "6c97cad1-93ac-4f20-bb78-b02e177d86db": {
+      "id": "6c97cad1-93ac-4f20-bb78-b02e177d86db",
+      "name": "Player 224",
+      "coins": 1000,
+      "wins": 0,
+      "losses": 0,
+      "banned": 0,
+      "createdAt": 1781716057579
+    }
+  },
+  "matches": []
+}
